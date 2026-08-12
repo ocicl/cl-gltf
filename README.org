@@ -7,4 +7,4 @@ glTF 2.0 parser for Common Lisp
 | commit  | becf28b                                        |
 | systems | cl-gltf                                        |
 |---------+------------------------------------------------|
- 
+  
