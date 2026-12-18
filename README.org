@@ -4,7 +4,7 @@ glTF 2.0 parser for Common Lisp
 
 |---------+------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/cl-gltf.git |
-| commit  | becf28b                                        |
+| commit  | 91e8e05                                        |
 | systems | cl-gltf                                        |
 |---------+------------------------------------------------|
   
